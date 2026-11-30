@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "required_buckets": [
+    "vault-a",
+    "vault-b"
+  ],
+  "objects": [
+    {
+      "id": "db-backup",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "min_copies": 2,
+  "horizon_days": 30,
+  "max_age_hours": 48
+}

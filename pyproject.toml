@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retentionlock-guard"
+version = "1.0.0"
+description = "Offline S3 Object Lock recovery-window and replica resilience auditor"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Felipe Silva"}]
+dependencies = []
+
+[project.scripts]
+retentionlock = "retentionlock.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Repository = "https://github.com/felipewatter/retentionlock-guard"
